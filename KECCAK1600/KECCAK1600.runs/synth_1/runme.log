@@ -1,0 +1,214 @@
+
+*** Running vivado
+    with args -log keccak_f1600.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source keccak_f1600.tcl
+
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sun Sep  6 12:42:39 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source keccak_f1600.tcl -notrace
+create_project: Time (s): cpu = 00:00:16 ; elapsed = 00:00:11 . Memory (MB): peak = 554.395 ; gain = 222.336
+Command: synth_design -top keccak_f1600 -part xc7z020clg484-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 12660
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 1161.109 ; gain = 530.219
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'keccak_f1600' [D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/keccak_f1600.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'keccak_round_simple' [D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/keccak_round_simple.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'theta' [D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/theta.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'theta' (0#1) [D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/theta.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'rho' [D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/rho.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'rho' (0#1) [D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/rho.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'pi' [D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/pi.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'pi' (0#1) [D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/pi.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chi' [D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/chi.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'chi' (0#1) [D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/chi.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'iota' [D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/iota.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'iota' (0#1) [D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/iota.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'keccak_round_simple' (0#1) [D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/keccak_round_simple.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'keccak_f1600' (0#1) [D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/keccak_f1600.sv:1]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1326.750 ; gain = 695.859
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:28 ; elapsed = 00:00:30 . Memory (MB): peak = 1326.750 ; gain = 695.859
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg484-1
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:28 ; elapsed = 00:00:30 . Memory (MB): peak = 1326.750 ; gain = 695.859
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:33 ; elapsed = 00:00:34 . Memory (MB): peak = 1326.750 ; gain = 695.859
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    5 Bit       Adders := 1     
++---XORs : 
+	   2 Input    320 Bit         XORs := 5     
+	   5 Input     64 Bit         XORs := 5     
+	   2 Input     64 Bit         XORs := 26    
+	   2 Input      1 Bit         XORs := 320   
++---Registers : 
+	             1600 Bit    Registers := 2     
+	                5 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input 1600 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:05 ; elapsed = 00:01:15 . Memory (MB): peak = 1681.121 ; gain = 1050.230
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:09 ; elapsed = 00:01:19 . Memory (MB): peak = 1681.121 ; gain = 1050.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:12 ; elapsed = 00:01:22 . Memory (MB): peak = 1681.121 ; gain = 1050.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:22 ; elapsed = 00:01:32 . Memory (MB): peak = 1797.453 ; gain = 1166.562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:22 ; elapsed = 00:01:32 . Memory (MB): peak = 1797.453 ; gain = 1166.562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:22 ; elapsed = 00:01:32 . Memory (MB): peak = 1797.453 ; gain = 1166.562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:22 ; elapsed = 00:01:32 . Memory (MB): peak = 1797.453 ; gain = 1166.562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:22 ; elapsed = 00:01:33 . Memory (MB): peak = 1797.453 ; gain = 1166.562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:23 ; elapsed = 00:01:33 . Memory (MB): peak = 1797.453 ; gain = 1166.562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |BUFG |     1|
+|2     |LUT1 |     1|
+|3     |LUT2 |     2|
+|4     |LUT3 |  3208|
+|5     |LUT4 |     8|
+|6     |LUT5 |  1920|
+|7     |LUT6 |    10|
+|8     |FDCE |  3220|
+|9     |IBUF |  1603|
+|10    |OBUF |  1602|
++------+-----+------+
+
+Report Instance Areas: 
++------+------------+--------------------+------+
+|      |Instance    |Module              |Cells |
++------+------------+--------------------+------+
+|1     |top         |                    | 11575|
+|2     |  u_round   |keccak_round_simple |  5127|
+|3     |    u_theta |theta               |  5127|
++------+------------+--------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:23 ; elapsed = 00:01:33 . Memory (MB): peak = 1797.453 ; gain = 1166.562
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:23 ; elapsed = 00:01:33 . Memory (MB): peak = 1797.453 ; gain = 1166.562
+Synthesis Optimization Complete : Time (s): cpu = 00:01:23 ; elapsed = 00:01:33 . Memory (MB): peak = 1797.453 ; gain = 1166.562
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.238 . Memory (MB): peak = 1823.539 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1952.672 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 667a31ee
+INFO: [Common 17-83] Releasing license: Synthesis
+24 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:34 ; elapsed = 00:01:47 . Memory (MB): peak = 1952.672 ; gain = 1346.613
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.083 . Memory (MB): peak = 1952.672 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/HDLProjects/KECCAK1600/KECCAK1600.runs/synth_1/keccak_f1600.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file keccak_f1600_utilization_synth.rpt -pb keccak_f1600_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Sep  6 12:44:54 2026...

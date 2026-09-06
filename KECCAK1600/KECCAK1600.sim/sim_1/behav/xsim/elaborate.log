@@ -1,0 +1,29 @@
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/AMDDesignTools/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot keccak_f1600_tb_behav xil_defaultlib.keccak_f1600_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sim_1/imports/new/keccak_f1600_tb.sv" Line 1. Module keccak_f1600_tb doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/keccak_f1600.sv" Line 1. Module keccak_f1600 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/keccak_round_simple.sv" Line 1. Module keccak_round_simple doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/theta.sv" Line 1. Module theta doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/rho.sv" Line 1. Module rho doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/pi.sv" Line 1. Module pi doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/chi.sv" Line 1. Module chi doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sources_1/imports/new/iota.sv" Line 1. Module iota doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.theta
+Compiling module xil_defaultlib.rho
+Compiling module xil_defaultlib.pi
+Compiling module xil_defaultlib.chi
+Compiling module xil_defaultlib.iota
+Compiling module xil_defaultlib.keccak_round_simple
+Compiling module xil_defaultlib.keccak_f1600
+Compiling module xil_defaultlib.keccak_f1600_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot keccak_f1600_tb_behav

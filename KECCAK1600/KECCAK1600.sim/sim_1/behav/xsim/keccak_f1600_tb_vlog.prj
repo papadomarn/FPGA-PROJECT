@@ -1,0 +1,16 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+"../../../../KECCAK1600.srcs/sources_1/imports/new/chi.sv" \
+"../../../../KECCAK1600.srcs/sources_1/imports/new/iota.sv" \
+"../../../../KECCAK1600.srcs/sources_1/imports/new/keccak_f1600.sv" \
+"../../../../KECCAK1600.srcs/sources_1/imports/new/keccak_round_simple.sv" \
+"../../../../KECCAK1600.srcs/sources_1/imports/new/pi.sv" \
+"../../../../KECCAK1600.srcs/sources_1/imports/new/rho.sv" \
+"../../../../KECCAK1600.srcs/sources_1/imports/new/theta.sv" \
+"../../../../KECCAK1600.srcs/sim_1/imports/new/keccak_f1600_tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

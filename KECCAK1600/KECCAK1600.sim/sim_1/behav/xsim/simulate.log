@@ -1,0 +1,65 @@
+Time resolution is 1 ps
+---------------------------------------
+RESET RELEASED
+---------------------------------------
+START Keccak-f[1600]
+Input state = all zeros
+time=65000 ns  round=0  busy=1
+time=75000 ns  round=1  busy=1
+time=85000 ns  round=2  busy=1
+time=95000 ns  round=3  busy=1
+time=105000 ns  round=4  busy=1
+time=115000 ns  round=5  busy=1
+time=125000 ns  round=6  busy=1
+time=135000 ns  round=7  busy=1
+time=145000 ns  round=8  busy=1
+time=155000 ns  round=9  busy=1
+time=165000 ns  round=10  busy=1
+time=175000 ns  round=11  busy=1
+time=185000 ns  round=12  busy=1
+time=195000 ns  round=13  busy=1
+time=205000 ns  round=14  busy=1
+time=215000 ns  round=15  busy=1
+time=225000 ns  round=16  busy=1
+time=235000 ns  round=17  busy=1
+time=245000 ns  round=18  busy=1
+time=255000 ns  round=19  busy=1
+time=265000 ns  round=20  busy=1
+time=275000 ns  round=21  busy=1
+time=285000 ns  round=22  busy=1
+time=295000 ns  round=23  busy=1
+
+FINAL KECCAK-f[1600] STATE
+---------------------------------------
+lane[0] = f1258f7940e1dde7
+lane[1] = 84d5ccf933c0478a
+lane[2] = d598261ea65aa9ee
+lane[3] = bd1547306f80494d
+lane[4] = 8b284e056253d057
+lane[5] = ff97a42d7f8e6fd4
+lane[6] = 90fee5a0a44647c4
+lane[7] = 8c5bda0cd6192e76
+lane[8] = ad30a6f71b19059c
+lane[9] = 30935ab7d08ffc64
+lane[10] = eb5aa93f2317d635
+lane[11] = a9a6e6260d712103
+lane[12] = 81a57c16dbcf555f
+lane[13] = 43b831cd0347c826
+lane[14] = 01f22f1a11a5569f
+lane[15] = 05e5635a21d9ae61
+lane[16] = 64befef28cc970f2
+lane[17] = 613670957bc46611
+lane[18] = b87c5a554fd00ecb
+lane[19] = 8c3ee88a1ccf32c8
+lane[20] = 940c7922ae3a2614
+lane[21] = 1841f924a2c509e4
+lane[22] = 16f53526e70465c2
+lane[23] = 75f644e97f30a13b
+lane[24] = eaf1ff7b5ceca249
+---------------------------------------
+PASS: Final state is not zero
+---------------------------------------
+DONE!
+time=305000 ns
+---------------------------------------
+$finish called at time : 316 ns : File "D:/HDLProjects/KECCAK1600/KECCAK1600.srcs/sim_1/imports/new/keccak_f1600_tb.sv" Line 155
