@@ -1,0 +1,33 @@
+# ---- Vivado generated / regenerable (do NOT commit) ----
+*.cache/
+*.hw/
+*.sim/
+*.gen/
+*.runs/
+*.ip_user_files/
+*.srcs/sources_1/ip/*/*.xml
+.Xil/
+*.jou
+*.log
+*.str
+*.backup.jou
+*.backup.log
+vivado_*.str
+vivado.jou
+vivado.log
+usage_statistics_webtalk/
+webtalk*.jou
+webtalk*.log
+
+# ---- OS / editor junk ----
+Thumbs.db
+desktop.ini
+.DS_Store
+*~
+*.swp
+
+# ---- what you DO keep ----
+# *.xpr                (project file - keep it)
+# *.srcs/**/*.sv .v    (your HDL sources - keep them)
+# *.xdc / *.sdc        (constraints - keep them)
+# *.tcl                (build/recreate scripts - keep them)
